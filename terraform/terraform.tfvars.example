@@ -1,0 +1,10 @@
+project_name = "devops-project"
+environment  = "dev"
+aws_region   = "us-west-2"
+azure_location = "West US 2"
+
+tags = {
+  Owner       = "DevOps Team"
+  CostCenter  = "Engineering"
+  Terraform   = "true"
+}

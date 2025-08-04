@@ -1,0 +1,23 @@
+---
+- name: Setup web servers
+  hosts: webservers
+  become: yes
+  roles:
+    - common
+    - nginx
+    - docker
+
+- name: Setup database servers
+  hosts: databases
+  become: yes
+  roles:
+    - common
+    - postgresql
+
+- name: Setup load balancers
+  hosts: loadbalancers
+  become: yes
+  roles:
+    - common
+    - nginx
+    - haproxy
